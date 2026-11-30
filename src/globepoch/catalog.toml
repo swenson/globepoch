@@ -486,3 +486,545 @@ redact = [
   [0.4795, 0.4895, 0.487, 0.4945], # year on 'Genl. Wool's Route' in Texas
   [0.712, 0.955, 0.752, 0.988], # library date stamp
 ]
+
+[[map]]
+id = "ortelius-ireland"
+year = 1598
+title = "Hiberniae, Britannicae Insulae, Nova Descriptio"
+creator = "Abraham Ortelius"
+place = "Ireland"
+source_page = "https://www.loc.gov/item/99466749/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5780:g5780:ea000001"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Abraham Ortelius's Ireland, first issued in 1573 in an addition to his Theatrum Orbis Terrarum, the first modern atlas; this copy is from a later printing. West is at the top. A Latin note near the Ards peninsula records Elizabeth I granting that land to Sir Thomas Smith for an English colony."
+redact = [
+  [0.6545, 0.879, 0.676, 0.896],  # '1572' ending the Smith colony note
+  [0.902, 0.924, 0.9745, 0.981],  # library date stamp
+  [0.854, 0.978, 0.892, 1.0],     # pencilled '20A'
+  [0.978, 0.968, 1.0, 1.0],       # pencilled '15', bottom-right edge
+]
+
+[[map]]
+id = "norman-new-orleans"
+year = 1854
+title = "Norman's plan of New Orleans & environs"
+creator = "Benjamin Moore Norman (lithographed by G. Hayward, New York)"
+place = "New Orleans, Louisiana"
+source_page = "https://www.loc.gov/item/2012593335/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:fi000029"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "New Orleans two years after it merged its three separate municipalities and annexed the city of Lafayette in 1852. The map is coloured by the resulting four districts and eleven wards; old Lafayette is the Fourth District, ending at Toledano Street beside Jefferson City. This copy came from President Millard Fillmore's map collection."
+redact = [
+  [0.1315, 0.1425, 0.1735, 0.1665],  # year in the title, above 'B. M. Norman, Publisher'
+  [0.0255, 0.1585, 0.0825, 0.2055],  # library date stamp
+  [0.708, 0.988, 0.9965, 0.999],     # 'Entered according to Act of Congress in the year ...' below the border
+]
+
+[[map]]
+id = "hayashi-kyoto"
+year = 1686
+title = "Pictorial map of Kyoto"
+creator = "Hayashi Yoshinaga (publisher)"
+place = "Kyoto, Japan"
+source_page = "https://www.loc.gov/item/2021668279/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:43:6:wdl_14436:ezu7"
+credit = "National Diet Library, via the Library of Congress"
+blurb = "A hand-coloured woodblock map of Kyoto, 166 cm tall, from the Kyoto map publisher Hayashi Yoshinaga. Every block of the street grid is named, with Nijō Castle and the imperial palace near the centre; notes around the hills give temples' founders and rice-stipend holdings, some printed sideways or upside down."
+redact = [
+  [0.016, 0.746, 0.048, 0.789],    # colophon: era name and year
+  [0.016, 0.789, 0.042, 0.856],    # colophon: year, month and day
+  [0.016, 0.969, 0.0385, 0.9885],  # round library acquisition seal with a date
+  [0.9665, 0.012, 0.989, 0.027],   # shelfmark label, top right
+]
+
+[[map]]
+id = "poole-panama-canal"
+year = 1912
+title = "Aero view of the Panama Canal, looking southwest"
+creator = "Poole Brothers, Chicago (for the Illinois Central Railroad)"
+place = "Panama Canal, Panama"
+source_page = "https://www.loc.gov/item/2011590002/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4872:g4872p:ct003482"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A bird's-eye view drawn by Poole Brothers of Chicago for the Illinois Central Railroad, which promoted New Orleans as the gateway to the canal then being built. Tables below compare sailing distances from New Orleans and New York. Look for the Gatun, Pedro Miguel and Miraflores locks and the Culebra Cut."
+redact = [
+  [0.0675, 0.8095, 0.1075, 0.8165],  # 'COPYRIGHT, 1912,' (lower-left corner of the view)
+  [0.5425, 0.8825, 0.5555, 0.891],   # '395' in 'to be realized 395 years after first proposed'
+  [0.533, 0.909, 0.549, 0.9305],     # chronology years 1872-1875, 1879, 1881
+  [0.641, 0.9, 0.6535, 0.9385],      # chronology years 1889, 1894, 1902, 1903, 1904, 1915
+  [0.2865, 0.866, 0.3105, 0.8735],   # copyright registration stamp '© Cl.F 23211'
+  [0.9455, 0.873, 0.974, 0.8935],    # 'Map Division JAN 15 1913 Library of Congress' stamp
+]
+
+[[map]]
+id = "gutierrez-americas"
+year = 1562
+title = "Americae sive quartae orbis partis nova et exactissima descriptio"
+creator = "Diego Gutiérrez (engraved by Hieronymus Cock)"
+place = "The Americas"
+source_page = "https://www.loc.gov/item/map49000970/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct000342"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Diego Gutiérrez's six-sheet wall map of the Americas, engraved in Antwerp by Hieronymus Cock. It is the first known printed map to use the name California, and only two copies survive. Look for mermaids in the Pacific, Patagonian giants and an erupting volcano in central Mexico."
+redact = [
+  [0.94, 0.084, 0.967, 0.0925],       # 'Hiero. Cock excude. <year>' in the title strip, top right
+  [0.0885, 0.5865, 0.1055, 0.593],    # 'A° 1530' in the Peru cartouche
+  [0.1185, 0.9055, 0.147, 0.9103],    # year digits under 'cum gratia et privilegio', bottom left
+]
+
+[[map]]
+id = "milcent-lisbon"
+year = 1785
+title = "Plano geral da Cidade de Lisboa"
+creator = "Francisco Domingos Milcent"
+place = "Lisbon, Portugal"
+source_page = "https://www.loc.gov/item/2021668347/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:92:6:wdl_00926:cart542216"
+credit = "National Library of Brazil, via the Library of Congress"
+crop = [0.025, 0.11, 0.915, 0.985]
+blurb = "Lisbon thirty years after the 1755 earthquake. Look for the rebuilt Baixa: a regular grid of new streets running from the Rossio (b) down to the Praça do Comércio (Z) on the river, set among the older, irregular neighbourhoods around it."
+redact = [
+  [0.6925, 0.101, 0.762, 0.1365],  # year at the end of the title
+  [0.313, 0.0725, 0.378, 0.0995],  # library register stamp above the title
+]
+
+[[map]]
+id = "cia-africa"
+year = 1950
+title = "Africa, administrative divisions"
+creator = "U.S. Central Intelligence Agency, Map Division"
+place = "Africa"
+source_page = "https://www.loc.gov/item/97687633/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002839"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A CIA map sorting Africa by political status, colour-coded by ruling power. Letters mark colonies, protectorates, trust territories and more; only Egypt, Ethiopia and Liberia are labelled independent, and the Union of South Africa is a self-governing dominion."
+redact = [
+  [0.3445, 0.569, 0.402, 0.588],    # '—1950' in the title
+  [0.9135, 0.0335, 0.941, 0.0435],  # serial '11743', top right
+  [0.1045, 0.9485, 0.231, 0.958],   # production line '11743 Map Division, CIA, 11-50'
+  [0.021, 0.969, 0.152, 0.9915],    # pencilled LC number '97-687633'
+  [0.5155, 0.969, 0.666, 0.989],    # pencilled call number 'G8200 1950 .U5'
+  [0.808, 0.959, 0.913, 0.995],     # handwritten 'CIA-11743 E000-23'
+  [0.815, 0.79, 0.945, 0.8825],     # 'Library of Congress FEB 7 1989' stamp
+]
+
+[[map]]
+id = "bast-amsterdam"
+year = 1597
+title = "Amstelredam"
+creator = "Pieter Bast"
+place = "Amsterdam, Netherlands"
+source_page = "https://www.loc.gov/item/2021668584/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam"
+credit = "National Library of Sweden, via the Library of Congress"
+blurb = "Pieter Bast's bird's-eye view of Amsterdam from the IJ, the first new plan of the city in about fifty years. The harbour is crowded with ships; captions mark ships from the East Indies and Java and ships for the West Indies. Look for the gallows and execution wheels at bottom right."
+redact = [
+  [0.8645, 0.1935, 0.8975, 0.2038],  # 'ANNO <year>' tablet under the legend cartouche
+  [0.0335, 0.9575, 0.0535, 0.9705],  # pencilled shelfmark, bottom-left margin
+  [0.0, 0.0, 0.016, 0.002],          # scan copyright line with its year, top-left edge
+]
+
+[[map]]
+id = "beer-maedler-moon"
+year = 1834
+title = "Mappa selenographica totam Lunae hemisphaeram visibilem complectens"
+creator = "Wilhelm Beer and Johann Heinrich Mädler"
+place = "The Moon (near side)"
+source_page = "https://www.loc.gov/item/79693572/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3195:g3195:ct006939"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "The first large-scale map of the Moon based on precise micrometer measurements, made by Johann Mädler and Wilhelm Beer at Beer's private observatory in Berlin. South is at the top, as astronomers' inverting telescopes showed it: look for 'Polus Australis' at the top edge, with the crater Tycho below it."
+redact = [
+  [0.1058, 0.9394, 0.1285, 0.9452],  # year in Roman numerals under 'BEROLINI' in the title
+  [0.8415, 0.8945, 0.8695, 0.9145],  # library date stamp
+  [0.8645, 0.9715, 0.957, 0.9885],   # pencilled call number, bottom margin
+  [0.0205, 0.9805, 0.0455, 0.9875],  # catalogue number label, bottom-left corner
+]
+
+[[map]]
+id = "delisle-louisiana"
+year = 1718
+title = "Carte de la Louisiane et du cours du Mississipi"
+creator = "Guillaume Delisle"
+place = "Mississippi valley and Gulf coast"
+source_page = "https://www.loc.gov/item/2001624908/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct000666"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Guillaume Delisle's Louisiana, the first detailed printed map of the Mississippi and the Gulf coast and one of the first to show Texas. Dotted lines trace the routes of de Soto, Tonty and St. Denis; look for where La Salle was killed, west of Natchitoches, and the inset of the river mouths at bottom right."
+redact = [
+  [0.0855, 0.4455, 0.1065, 0.4545],   # Villanueva de Santa Maria de Grado 'fondée en 1705'
+  [0.058, 0.5405, 0.075, 0.5485],     # S. Phelipe d'Albuquerque 'fondée en 1705'
+  [0.1835, 0.711, 0.1975, 0.7245],    # St. Denis route 'en 1716'
+  [0.1945, 0.7435, 0.2055, 0.7545],   # St. Denis route 'en 1713'
+  [0.2505, 0.7475, 0.2585, 0.7525],   # 'Icy fut tué M. de la Salle en 1687'
+  [0.2755, 0.7295, 0.2855, 0.7365],   # Mission de los Teyas 'établie en 1716'
+  [0.3075, 0.7235, 0.3185, 0.7295],   # Nadacoc 'détruit par les Chicachas en 1714'
+  [0.3465, 0.7225, 0.3585, 0.7285],   # Natchitoches 'établissement ... fait en 1717'
+  [0.355, 0.61, 0.3665, 0.6175],      # route of M. Cavelier '1687'
+  [0.229, 0.8385, 0.24, 0.843],       # Fort François of La Salle 'l'an 1685'
+  [0.2235, 0.863, 0.2305, 0.87],      # route of the Spanish 'en 1689'
+  [0.4715, 0.6855, 0.479, 0.695],     # route of M. de Tonty '1702'
+  [0.62, 0.7545, 0.634, 0.76],        # Ste Marie d'Apalache 'détruit en 1705'
+  [0.578, 0.9295, 0.611, 0.938],      # imprint 'avec Privilege du Roy Juin <year>'
+  [0.955, 0.0, 1.0, 0.0145],          # pencilled year and number, top right corner
+]
+
+[[map]]
+id = "war-department-korea"
+year = 1904
+title = "Map of Korea and Manchuria"
+creator = "U.S. War Department, Military Information Division (issued by the National Geographic Society)"
+place = "Korea, Manchuria and northern China"
+source_page = "https://www.loc.gov/item/2004629236/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7900:g7900:ct001325"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A U.S. War Department map reissued as a National Geographic supplement just after war broke out between Russia and Japan. Insets show the Russian ports of Vladivostok and Port Arthur. On this copy someone underlined towns from Shanghai to Khabarovsk in pink and wrote dates beside them."
+redact = [
+  [0.602, 0.002, 0.689, 0.022],     # 'March, 1904.' in the National Geographic supplement line
+  [0.398, 0.9245, 0.4285, 0.9288],  # 'February, 1904.' under the title
+  [0.872, 0.977, 0.908, 1.0],       # pencilled call number 'G7900 1904 .U5'
+  [0.782, 0.2125, 0.8125, 0.2222],  # pink handwritten 'Nov 9 '06', Khabarovsk
+  [0.4835, 0.3438, 0.508, 0.349],   # pink 'Dec 20 '06', Harbin
+  [0.694, 0.421, 0.715, 0.427],     # pink 'Oct. 18 '06', Nikolsk
+  [0.687, 0.4522, 0.711, 0.4568],   # pink 'Sept 20 '06', Vladivostok
+  [0.589, 0.4785, 0.6085, 0.4848],  # pink 'Sept 4 '06', Hoiriang
+  [0.369, 0.4755, 0.3825, 0.4795],  # pink 'Jan 15', Kaiyuan
+  [0.370, 0.5148, 0.387, 0.521],    # pink 'May 24', Mukden
+  [0.315, 0.5355, 0.339, 0.5515],   # pink handwriting around Niuchwang
+  [0.48, 0.5435, 0.4985, 0.5565],   # pink handwriting (date) by the Yalu
+  [0.0845, 0.5725, 0.1035, 0.5795], # pink handwriting under Peking
+  [0.086, 0.6, 0.104, 0.604],       # pink handwriting under Tientsin
+  [0.267, 0.635, 0.298, 0.643],     # pink handwritten date ending ''06', Port Arthur
+  [0.2515, 0.9492, 0.283, 0.961],   # pink handwritten date, Shanghai
+]
+
+[[map]]
+id = "principe-lima"
+year = 1674
+title = "Planta de la muy yllustre ciudad de los Reyes, corte del reino del Peru"
+creator = "Bernardo Clemente Príncipe"
+place = "Lima, Peru"
+source_page = "https://www.loc.gov/item/2010592749/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5314:g5314l:ct003208"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A hand-drawn plan of Lima, the 'City of the Kings' and capital of the Viceroyalty of Peru, dedicated to the head of the Mercedarian order there. Often called the first complete plan of the city, it shows the street grid running out into orchards with no city wall; Lima's walls were built in the 1680s."
+redact = [
+  [0.0815, 0.7495, 0.1285, 0.7568],  # 'Año de <year>' in the maker's cartouche
+]
+
+[[map]]
+id = "bachelder-gettysburg"
+year = 1863
+title = "Gettysburg battle-field. Battle fought at Gettysburg, Pa., by the Federal and Confederate armies, commanded respectively by Gen. G.G. Meade and Gen. Robert E. Lee"
+creator = "John B. Bachelder (lithographed by Endicott & Co.)"
+place = "Gettysburg battlefield, Pennsylvania"
+source_page = "https://www.loc.gov/item/2007630423/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0324000"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "John Bachelder reached Gettysburg before the dead were buried and interviewed wounded soldiers of both armies to place the units on this bird's-eye view. Meade and his corps commanders signed off on its accuracy. Look for the spot where General Reynolds was killed, and the Wheat-field below Round Top."
+redact = [
+  [0.4185, 0.8495, 0.454, 0.859],    # battle dates in the title line
+  [0.4828, 0.7418, 0.4893, 0.7463],  # year in 'Entered according to Act of Congress in the year ...'
+  [0.087, 0.8095, 0.0965, 0.818],    # 'July 1st' under Doubleday's signature
+  [0.081, 0.8295, 0.0995, 0.8385],   # 'July 2d & 3d' under Newton's signature
+  [0.078, 0.88, 0.104, 0.889],       # 'July 3d and part of 2d' under Birney's signature
+  [0.8168, 0.1995, 0.8258, 0.2065],  # '(July ..' in 'Cav. Skirmish line', near John Blocher's
+]
+
+[[map]]
+id = "schoner-celestial-gores"
+year = 1517
+title = "Celestial globe gores"
+creator = "Johann Schöner"
+place = "The constellations (celestial globe)"
+source_page = "https://www.loc.gov/item/2016586439/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3191:g3191b:ct007571"
+credit = "Library of Congress, Jay I. Kislak Collection"
+blurb = "The earliest known celestial globe gores, by Johann Schöner. They were bound in the same volume that preserved Waldseemüller's 1507 world map, the first to name America. They look like proof sheets, since the lines for the tropics and ecliptic are missing. Look for the red numbers added by hand beside the stars."
+
+[[map]]
+id = "freycinet-australia"
+year = 1808
+title = "Carte générale de la Nouvelle Hollande"
+creator = "Louis de Freycinet (engraved by P. A. F. Tardieu)"
+place = "Australia"
+source_page = "https://www.loc.gov/item/98687106/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8960:g8960:ct000178"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Louis de Freycinet's chart from the French Baudin expedition of 1800–1804, issued in the atlas of the voyage. It names the south coast 'Terre Napoléon', with Golfe Bonaparte and Golfe Joséphine for today's Spencer Gulf and Gulf St Vincent."
+redact = [
+  [0.1715, 0.76, 0.187, 0.7665],     # year in the title banner
+  [0.7865, 0.4238, 0.7975, 0.4285],  # year in 'Banc vû par Flinders, en ...' off the Queensland coast
+  [0.9232, 0.8985, 0.9355, 0.9045],  # year at the end of the N.B. note, bottom right
+]
+
+[[map]]
+id = "york-ancient-world"
+year = 1926
+title = "A child's map of the ancient world"
+creator = "Alice York (designed by Ilonka Karasz)"
+place = "Mediterranean and the Near East"
+source_page = "https://www.loc.gov/item/94681976/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct012050"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A pictorial history map for children, designed by Ilonka Karasz and published by the John Day Company in New York. The border is a timeline of rulers, heroes, philosophers and gods from Sargon to Justinian; inside, look for Hannibal's elephants crossing the Alps and Attila's Huns."
+redact = [
+  [0.0345, 0.943, 0.06, 0.9505],     # pencilled LC number '94-681976'
+  [0.808, 0.9335, 0.852, 0.9655],    # 'Library of Congress MAR 9 1994' stamp
+  [0.8945, 0.9375, 0.929, 0.9443],   # 'COPYRIGHT/1926' (before 'Alice York')
+  [0.8945, 0.9443, 0.955, 0.954],    # pencilled call number 'G5672.M4S2 1926 .Y6'
+]
+
+[[map]]
+id = "mercator-cologne"
+year = 1571
+title = "Colonia Agrippina exactissime descripta"
+creator = "Arnold Mercator"
+place = "Cologne, Germany"
+source_page = "https://www.loc.gov/item/2021668585/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:0:wdl_14390:koln_1571_DelaG_151_Cologne"
+credit = "National Library of Sweden, via the Library of Congress"
+blurb = "Arnold Mercator, son of Gerard, measured the city for this plan, printed at about 1.1 by 1.7 metres. The side panels record Roman altars, inscriptions and statues found around Cologne, most of them now lost. Look for the unfinished cathedral with its medieval crane still standing on the tower stump."
+redact = [
+  [0.518, 0.029, 0.6175, 0.0505],    # year in Roman numerals in the title band
+  [0.837, 0.2498, 0.8415, 0.2528],   # '1545' (Porta Martis demolished) in the De Fundatione text
+  [0.8885, 0.7915, 0.9015, 0.7975],  # 'Anno Domini' in the privilege cartouche
+  [0.8615, 0.7925, 0.8815, 0.801],   # year and 'ultima Augusti' in the privilege cartouche
+  [0.016, 0.9615, 0.029, 0.9725],    # pencilled shelfmark, bottom-left margin
+  [0.9735, 0.97, 0.9865, 0.9835],    # pencilled shelfmark, bottom-right margin
+]
+
+[[map]]
+id = "jefferys-havana"
+year = 1762
+title = "Plan of the city and harbour of the Havana"
+creator = "Thomas Jefferys"
+place = "Havana, Cuba"
+source_page = "https://www.loc.gov/item/74690535/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4924:g4924h:ar180900"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Thomas Jefferys published this plan in London in 1762, the year a British force besieged and captured Havana. The key on the right lists the city's batteries and their guns; look for the Morro castle guarding the harbour mouth."
+redact = [
+  [0.543, 0.9375, 0.787, 0.966],  # pencilled call number with the year
+  [0.064, 0.9325, 0.16, 0.956],   # pencilled catalogue card number
+  [0.963, 0.01, 0.995, 0.032],    # pencilled '140', top-right corner
+]
+
+[[map]]
+id = "north-polar-sea"
+year = 1855
+title = "Chart of the North Polar Sea"
+creator = "British Admiralty Hydrographic Office (engraved by J. & C. Walker)"
+place = "The Arctic"
+source_page = "https://www.loc.gov/item/2018587008/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9780:g9780:fi000113"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A British Admiralty chart of the Arctic centred on the pole, with Siberia along the bottom and the Canadian Arctic upside down across the top. Near the top of Greenland, look for the 'Open Sea of Kane', the ice-free polar sea that Elisha Kent Kane's American expedition reported seeing in 1854. It does not exist."
+redact = [
+  [0.009, 0.5235, 0.0165, 0.568],    # Admiralty imprint date, left margin (vertical)
+  [0.9375, 0.0575, 0.9595, 0.1015],  # library date stamp
+  [0.5155, 0.4865, 0.5228, 0.5115],  # handwritten year beside the pole
+  [0.5132, 0.5085, 0.5175, 0.5188],  # handwritten year beside the pole
+  [0.503, 0.522, 0.5142, 0.536],     # handwritten 'Dec.' beside the pole
+  [0.7182, 0.2692, 0.7236, 0.2765],  # 'Russian / British Boundary settled 1825'
+  [0.4188, 0.5503, 0.4224, 0.5562],  # "Parry's farthest July 1827" (first half of the year)
+  [0.4207, 0.554, 0.4244, 0.5592],   # "Parry's farthest July 1827" (second half)
+]
+
+[[map]]
+id = "martini-china"
+year = 1655
+title = "Imperii Sinarum nova descriptio"
+creator = "Martino Martini (published by Joan Blaeu)"
+place = "China, Korea and Japan"
+source_page = "https://www.loc.gov/item/2002625249/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7m:g7820m:g7820m:gct00076:ca000001"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "The general map of China from Novus Atlas Sinensis, the first European atlas of China, made by the Jesuit Martino Martini with Joan Blaeu in Amsterdam from Chinese surveys. Look for the Great Wall across the north and Korea drawn as a peninsula."
+redact = []
+
+[[map]]
+id = "cia-austria"
+year = 1949
+title = "Austria, zones of occupation"
+creator = "U.S. Central Intelligence Agency, Map Branch"
+place = "Austria"
+source_page = "https://www.loc.gov/item/2017585413/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6491:g6491s:ct008015"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A CIA map of Austria divided into American, British, French and Soviet occupation zones after the Second World War, with Vienna marked as jointly administered inside the Soviet zone. The dotted red strips are air corridors through the Soviet zone that aircraft could use without notice."
+redact = [
+  [0.869, 0.1245, 0.8965, 0.1365],  # serial '11085', top right
+  [0.067, 0.8575, 0.1805, 0.870],   # production line '11085 Map Branch, CIA, 3-49'
+  [0.073, 0.883, 0.183, 0.903],     # pencilled LC number '2017-585413'
+  [0.7335, 0.815, 0.838, 0.9015],   # 'Library of Congress Government Source MAY 31 1949' stamp
+  [0.7815, 0.9015, 0.958, 0.924],   # pencilled call number 'G6491.S73 1949 .U5'
+]
+
+[[map]]
+id = "bowen-scotland"
+year = 1752
+title = "A New & Accurate Map of Scotland or North Britain"
+creator = "Emanuel Bowen"
+place = "Scotland"
+source_page = "https://www.loc.gov/item/2012593525/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5770:g5770:ct002166a"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Emanuel Bowen's Scotland from his Complete Atlas, crowded with notes, from the Dutch herring fishery off Shetland to a Swedish East Indiaman wrecked in Orkney. Look for the Jacobite battlefields of Sheriffmuir, Prestonpans, Falkirk and Culloden, whose dates are painted out."
+redact = [
+  [0.7325, 0.2052, 0.7635, 0.2095],  # date of the Swecia wreck, Orkney
+  [0.5785, 0.4372, 0.5895, 0.4422],  # Culloden
+  [0.2395, 0.499, 0.2535, 0.503],    # 'Dangerous Rocks first discovered by Captn Mills'
+  [0.5935, 0.6195, 0.6095, 0.6227],  # Sheriffmuir
+  [0.569, 0.6383, 0.583, 0.6425],    # Falkirk
+  [0.6935, 0.6511, 0.7065, 0.6536],  # Prestonpans
+]
+
+[[map]]
+id = "coronelli-north-america"
+year = 1688
+title = "America Settentrionale colle nuove scoperte fin all'anno 1688"
+creator = "Vincenzo Coronelli"
+place = "North America"
+source_page = "https://www.loc.gov/item/2014588597/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct004091"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Vincenzo Coronelli's North America, later issued in his Atlante Veneto, with California drawn as an island. Its notes follow the French explorers: Marquette and Jolliet reaching the Mississippi, and La Salle claiming the country for the king of France. The Mississippi's mouth is placed far west of where it really is."
+redact = [
+  [0.2645, 0.1935, 0.282, 0.2025],    # title cartouche: "fin all'Anno <year>"
+  [0.2662, 0.3995, 0.2742, 0.4048],   # 'nel 1665' in the note on the fifteen provinces
+  [0.3595, 0.413, 0.372, 0.418],      # Marquette/Jolliet note: '17 Giugno' ...
+  [0.3535, 0.4175, 0.361, 0.4215],    # ... '1673'
+  [0.4318, 0.303, 0.4388, 0.3073],    # 'nel 1680' (named after the family of ...)
+  [0.4285, 0.4695, 0.4345, 0.4748],   # Fort Crevecoeur 'fabricato da M. de la Salle nel 1679'
+  [0.4058, 0.534, 0.4122, 0.5385],    # 'la Salle 1682' on the Mississippi
+  [0.3558, 0.544, 0.3605, 0.548],     # day '16' in La Salle's taking possession note
+  [0.33, 0.5475, 0.347, 0.5525],      # 'Marzo 1682' in the same note
+  [0.362, 0.5538, 0.3695, 0.5572],    # Fort ... 'nel 168x' at the Arkansas
+  [0.8058, 0.716, 0.808, 0.721],      # St Martin 'dal 1648' (lower part)
+  [0.8075, 0.7128, 0.81, 0.718],      # St Martin 'dal 1648' (upper part)
+  [0.778, 0.7455, 0.783, 0.7535],     # Ste Croix 'dal 1650'
+  [0.821, 0.7678, 0.833, 0.7722],     # Marie Galante 'dal 1648'
+  [0.8025, 0.8018, 0.8135, 0.8065],   # St Lucia 'dal 1650'
+  [0.789, 0.823, 0.7985, 0.8275],     # Grenada 'dal 1651'
+  [0.842, 0.827, 0.85, 0.8316],       # Tobago 'presa da M. D'Estrees 1679'
+  [0.9185, 0.89, 0.9595, 0.9105],     # 'G & M Division Library of Congress' stamp
+  [0.4465, 0.9655, 0.4765, 0.982],    # pencil number '23183/1', bottom margin
+  [0.945, 0.959, 0.9765, 0.9755],     # pencil number '23183/2', bottom right margin
+]
+
+[[map]]
+id = "laemmert-rio"
+year = 1867
+title = "Nova planta da cidade do Rio de Janeiro"
+creator = "E. & H. Laemmert"
+place = "Rio de Janeiro, Brazil"
+source_page = "https://www.loc.gov/item/2003682769/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5404:g5404r:br000055"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A plan of Rio de Janeiro, capital of the Empire of Brazil, sold by the German-born brothers Eduard and Heinrich Laemmert, publishers of the city's annual almanac. Look for the Morro do Castello by the harbour, a hill levelled in the early 1920s, and the first station of the Dom Pedro II railway by the Campo d'Acclamação."
+redact = [
+  [0.5125, 0.857, 0.5395, 0.871],  # year under the title imprint
+  [0.88, 0.82, 0.935, 0.867],      # library date stamp
+  [0.858, 0.979, 0.935, 1.0],      # pencilled call number, bottom margin
+  [0.736, 0.966, 0.774, 0.995],    # pencilled accession number and date, bottom margin
+  [0.004, 0.98, 0.053, 0.998],     # pencilled catalogue number, bottom-left corner
+]
+
+[[map]]
+id = "catherwood-jerusalem"
+year = 1835
+title = "Plan of Jerusalem"
+creator = "Frederick Catherwood (engraved by Samuel Bellin)"
+place = "Jerusalem"
+source_page = "https://www.loc.gov/item/2009579461/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7504:g7504j:ct002404"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Frederick Catherwood surveyed Jerusalem in 1833 and, dressed as an Egyptian officer, spent six weeks drawing the Haram, then closed to non-Muslims; his is the first reliable plan of the Temple Mount. Key no. 3, Pilate's House, marks the spot from which the city's panorama was drawn, later shown by Robert Burford in London's Leicester Square."
+redact = [
+  [0.8595, 0.8625, 0.9145, 0.8755],  # month and year after 'ARCHITECT.' in the title box
+  [0.766, 0.94, 0.933, 0.969],       # library stamp, bottom margin
+]
+
+[[map]]
+id = "franklin-gulf-stream"
+year = 1786
+title = "A chart of the Gulf Stream"
+creator = "Benjamin Franklin (engraved by James Poupard)"
+place = "North Atlantic Ocean and eastern North America"
+source_page = "https://www.loc.gov/item/2004627238/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9112:g9112g:ct000136"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "Benjamin Franklin printed this chart with his 'Maritime Observations' in the American Philosophical Society's Transactions. The stream's course came from his cousin Timothy Folger, a Nantucket captain. Look for Franklin himself in the title scene, talking with a crowned Neptune."
+
+[[map]]
+id = "gastaldi-brazil"
+year = 1565
+title = "Brasil"
+creator = "Giacomo Gastaldi (published by Ramusio)"
+place = "Coast of Brazil"
+source_page = "https://www.loc.gov/item/2021668321/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:80:7:wdl_00807:cart395872"
+credit = "National Library of Brazil, via the Library of Congress"
+blurb = "A woodcut from the third volume of Ramusio's travel collection, drawn with west at the top. Indigenous people harvest brazilwood and carry it to the shore, where one trades a log for a cup from Europeans. The two large ships fly French fleurs-de-lis; the three smaller ones carry the arms of Portugal."
+redact = [
+  [0.09, 0.9, 0.235, 0.94],     # pencilled shelfmark, bottom-left margin
+  [0.735, 0.862, 0.94, 0.948],  # pencilled note 'mapa do 3o vol. de Ramusio ... Venezia 1556'
+]
+
+[[map]]
+id = "hayden-yellowstone"
+year = 1871
+title = "Yellowstone National Park"
+creator = "F. V. Hayden, U.S. Geological Survey of the Territories (drawn by E. Hergesheimer, photolithographed by Julius Bien)"
+place = "Yellowstone, Wyoming and Montana, United States"
+source_page = "https://www.loc.gov/item/97683567/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd426:g4262:g4262y:ye000023"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "A map from Ferdinand Hayden's 1871 survey of the Yellowstone country, whose reports helped persuade Congress to make it the first national park. The dashed rectangle marks the boundary of the park, which Congress created in March 1872."
+redact = [
+  [0.748, 0.271, 0.779, 0.290],   # '1871' at the foot of the title
+  [0.791, 0.931, 0.884, 0.985],   # 'Map Division MAY 12 1914 Library of Congress' stamp
+]
+
+[[map]]
+id = "ashmun-liberia"
+year = 1830
+title = "Map of the West Coast of Africa from Sierra Leone to Cape Palmas, including the colony of Liberia"
+creator = "Jehudi Ashmun (published by Anthony Finley, engraved by J. H. Young)"
+place = "Liberia and Sierra Leone"
+source_page = "https://www.loc.gov/item/96680499/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8882:g8882c:lm000002"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "The coast of Liberia compiled from the surveys of Jehudi Ashmun, agent of the American Colonization Society, published after his death. The inset plans the new town of Monrovia on Cape Mesurado; its key lists a Baptist church, a Methodist chapel and a Lancaster school house."
+redact = [
+  [0.48, 0.903, 0.4935, 0.9125],      # year under 'Published by A. Finley Philada.'
+  [0.552, 0.887, 0.67, 0.979],        # 'G & M Division 5 JUL 1968 Library of Congress' stamp
+  [0.955, 0.645, 0.999, 0.75],        # pencilled call number 'G8880 <year> .A8 AmCol 2', right margin
+]
+
+[[map]]
+id = "melish-united-states"
+year = 1816
+title = "Map of the United States with the contiguous British & Spanish possessions"
+creator = "John Melish (engraved by J. Vallance and H. S. Tanner)"
+place = "United States and neighbouring territories"
+source_page = "https://www.loc.gov/item/96686676/"
+iiif = "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct000820"
+credit = "Library of Congress, Geography and Map Division"
+blurb = "John Melish's map, the first to show the United States reaching from the Atlantic to the Pacific; a later state was used to fix the boundary in the 1819 Adams-Onís Treaty with Spain. Look for Lewis and Clark's winter quarters at Fort Mandan and on the Columbia, and Pike's routes across the plains."
+redact = [
+  [0.0538, 0.2443, 0.0604, 0.248],    # Lewis & Clark wintering place '1805-6', Columbia mouth
+  [0.4012, 0.206, 0.4085, 0.2088],    # Lewis & Clark wintering place '1804-5', Fort Mandan
+  [0.305, 0.2546, 0.3105, 0.2588],    # Manuel's Fort 'in 1807'
+  [0.447, 0.282, 0.4548, 0.2852],     # Pike's Block H. 'Winter 1805-6'
+  [0.5335, 0.3905, 0.5395, 0.3968],   # 'Ceded by the Sac & Fox Indians 3. Nov.' ...
+  [0.5385, 0.3868, 0.5437, 0.392],    # ... '1804'
+  [0.637, 0.3222, 0.642, 0.328],      # 'by Treaty at Detroit 17 Nov. 1807'
+  [0.574, 0.4485, 0.5848, 0.4518],    # 'Ceded at Ft. Wayne 30 Sept. 1809'
+  [0.869, 0.783, 0.8945, 0.7897],     # 'Entered according to Act of Congress the 6th day of June <year>'
+  [0.81, 0.7858, 0.8215, 0.8118],     # pencilled call number 'G3700 <year> .M4d mel'
+  [0.8285, 0.8058, 0.8505, 0.8262],   # 'Division of Maps Library of Congress' stamp
+  [0.951, 0.0, 0.976, 0.0052],        # pencilled edition note, top right margin
+  [0.0215, 0.995, 0.041, 1.0],        # pencilled LC number, bottom left margin
+]
