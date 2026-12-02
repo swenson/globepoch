@@ -119,23 +119,26 @@ reuse `.cache/globepoch/`.
 ## Deployment
 
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) runs on every push to `main`,
-on a daily schedule starting at 00:01 UTC (when the new puzzle starts), and by hand from the
-Actions tab, where you can give it a date to build the site as it would look on that day. Each
-run:
+on a schedule (below), and by hand from the Actions tab, where you can give it a date to build
+the site as it would look on that day. Each run:
 
-1. **build** — builds the site with `--tiles-url` pointing at the bucket, then runs
+1. **check** — on a scheduled run, ends the run early when the live page already shows today's
+   puzzle and the last Pages deployment is of the current commit. Pushes and manual runs
+   always build.
+2. **build** — builds the site with `--tiles-url` pointing at the bucket, then runs
    `globepoch prepare` so tomorrow's run finds tomorrow's map already uploaded. Pyramids the bucket doesn't have yet go into a `tiles` artifact.
-2. **upload-tiles** — uploads that artifact to `s3://globepoch/tiles/` as public-read with a
+3. **upload-tiles** — uploads that artifact to `s3://globepoch/tiles/` as public-read with a
    one-year `Cache-Control`. It's skipped when there's nothing new, and it's the only job that
    sees the bucket keys.
-3. **deploy** — publishes the pages to GitHub Pages, but only if the upload worked, so a page
+4. **deploy** — publishes the pages to GitHub Pages, but only if the upload worked, so a page
    never links to tiles that aren't there.
-4. **tomorrow-tiled** — runs only when `globepoch prepare` failed, and fails the run after
+5. **tomorrow-tiled** — runs only when `globepoch prepare` failed, and fails the run after
    the deploy, so GitHub sends a failure notice (see [Tiling maps locally](#tiling-maps-locally)).
 
-GitHub can start scheduled runs hours late when it's busy, or skip them, so the workflow is
-also scheduled at 00:17, 00:43, 01:29 and 03:13 UTC. Each of those rebuilds the same day, so
-whichever runs first publishes the new puzzle and the rest change nothing. Once the new puzzle is
+The new puzzle starts at 00:00 UTC, but GitHub often starts scheduled runs hours late or
+skips them, so the workflow is scheduled every 10 minutes from 00:01 to 05:51 UTC and every 30
+minutes after that. The first one to run publishes the new puzzle, and the check job stops the
+rest. Once the new puzzle is
 due, the page's countdown says it's coming soon and checks the front page every two minutes,
 then links to the new map when it's up. [`ci.yml`](.github/workflows/ci.yml) runs the
 linters and tests on pushes and pull requests.

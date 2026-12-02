@@ -10,12 +10,10 @@ on:
     branches: [main]
   schedule:
     # The new puzzle starts at 00:00 UTC. GitHub can start scheduled runs hours late or skip
-    # them, so later runs rebuild the same day in case the earlier ones haven't happened.
-    - cron: "1 0 * * *"
-    - cron: "17 0 * * *"
-    - cron: "43 0 * * *"
-    - cron: "29 1 * * *"
-    - cron: "13 3 * * *"
+    # them, so the workflow is scheduled every 10 minutes until 06:00 UTC and every 30 minutes
+    # after that. The check job ends a scheduled run early once the site is up to date.
+    - cron: "1-59/10 0-5 * * *"
+    - cron: "7,37 6-23 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -37,7 +35,45 @@ env:
   GLOBEPOCH_TILES_URL: ${{ vars.TILES_URL || 'https://globepoch.sfo2.digitaloceanspaces.com/tiles' }}
 
 jobs:
+  # A scheduled run builds only when the live page isn't today's puzzle, or the last Pages
+  # deployment isn't of this commit (a push run can be cancelled while it waits for the
+  # concurrency group). Pushes and manual runs always build.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      deployments: read
+      pages: read
+    outputs:
+      build: ${{ steps.live.outputs.build }}
+    steps:
+      - id: live
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          build=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            site=$(gh api "repos/$REPO/pages" --jq .html_url) || site=
+            live=$(curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "$site" | python3 -c '
+          import json, re, sys
+          m = re.search(r"<script id=\"puzzle-data\"[^>]*>(.*?)</script>", sys.stdin.read(), re.S)
+          print(json.loads(m.group(1))["date"])') || live=
+            deployment=$(gh api "repos/$REPO/deployments?environment=github-pages&per_page=1" \
+              --jq '.[0] | "\(.sha) \(.statuses_url)"') || deployment=
+            read -r sha statuses <<< "$deployment"
+            state=$(gh api "$statuses" --jq '.[0].state') || state=
+            echo "live page: ${live:-unknown}; last deployment: ${sha:-none} (${state:-unknown})"
+            if [ "$live" = "$(date -u +%F)" ] && [ "$sha" = "$GITHUB_SHA" ] && [ "$state" = success ]; then
+              build=false
+              echo "The site is up to date."
+            fi
+          fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: check
+    if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
