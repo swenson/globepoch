@@ -12,7 +12,7 @@ on:
     # The new puzzle starts at 00:00 UTC. GitHub can start scheduled runs hours late or skip
     # them, so the workflow is scheduled every 10 minutes until 06:00 UTC and every 30 minutes
     # after that. The check job ends a scheduled run early once the site is up to date.
-    - cron: "1-59/10 0-5 * * *"
+    - cron: "1,11,21,31,41,51 0-5 * * *"
     - cron: "7,37 6-23 * * *"
   workflow_dispatch:
     inputs:
